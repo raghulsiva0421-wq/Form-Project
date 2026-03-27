@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Feedback Form</title>
+</head>
+<body>
+  <table border="1">
+  <form>
+  <h2><u>Student Feedback Form</u></h2>
+
+  <lable for="name">Student Name</lable><br>
+  <input type="text" id="name" name="name" placeholder="Enter the Name" required="Please Enter the Name"><br>
+  <br>
+
+  <lable for="email">Student Email</lable><br>
+  <input type="text" id="email" email="email" placeholder="Enter your Email" required><br>
+  <br>
+
+  <lable for="dept"> Department</lable><br>
+  <select id="Department" dept="Department" required>
+  <option value="">--Select the Department--</option>
+  <option Value="MBA">MBA</option>
+  <option value="CSE">CSE</option>
+  <option value="IT">IT</option>
+  <option values="M.COM">M.Com</option>
+  </select><br><br>
+
+    <lable for="Year"> Year of Passing</lable><br>
+    <input type="date" id="Year" name="date" required><br><br>
+
+    <label for="rating">Rating</label><br>
+    <input type="radio" id="excellent" name="rating" value="Excellent" required>
+    <label for="excellent">Excellent</label><br>
+
+    <input type="radio" id="good" name="rating" value="good" required>
+    <label for="good">Good</label><br>
+
+    <input type="radio" id="average" name="rating" value="average" required>
+    <label for="average">Average</label><br><br>
+
+    <label for="comment">Comments:</label><br>
+    <textarea id="comment" name="comment" placeholder="Write your feedback here..." rows="4" cols="30" required></textarea><br><br>
+
+    <input type="submit" value="Send Feedback">
+
+  </form>
+</table>
+</body>
+</html>
